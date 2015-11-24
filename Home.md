@@ -2,8 +2,6 @@ GameCenter Manager helps to manage Game Center in iOS and OS X apps. Report and 
 
 # Feature Overview
 
-***
-
 ### Check GameKit Availability
 GameCenter Manager sets up and checks for GameKit's availability in the blink of an eye. No need to write code checking for internet connection, OS versions, etc.
 
